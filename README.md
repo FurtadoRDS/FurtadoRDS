@@ -16,14 +16,13 @@
 
 ## Sobre mim
 
-Sou estudante de Sistemas de Informação na Estácio e estagiário de suporte de TI no Grupo Rio Mais. Na empresa, também desenvolvo o sistema interno de gestão de contratos, do front-end ao back-end.
-
+Sou estudante de Sistemas de Informação na Estácio e estagiário de suporte de TI no Grupo Rio Mais. Na empresa, também desenvolvo o Mais Contratos, o sistema interno de gestão de contratos, do front-end ao back-end.
 
 ## O que estou construindo
 
 **Mais Contratos** · sistema interno do Grupo Rio Mais<br>
-Gestão de contratos com anexo em PDF, dashboard de custos, calendário de vencimentos, controle de acesso por perfis e avisos por e-mail. Tem mais de 120 testes automatizados rodando em integração contínua.<br>
-`React` `TypeScript` `Laravel` `PostgreSQL` `Docker` · [Ver no portfólio](https://joao-furtado-portfolio-v1.vercel.app/#projetos) · código privado
+Gestão de contratos que lê o PDF com a API da OpenAI para preencher o cadastro e conta com um assistente que responde perguntas sobre os contratos. Também registra renovações e reajustes e avisa por e-mail sobre vencimentos. São mais de 300 testes automatizados rodando em integração contínua.<br>
+`React` `TypeScript` `Laravel` `PostgreSQL` `Docker` `API da OpenAI` · [Ver no portfólio](https://joao-furtado-portfolio-v1.vercel.app/#projetos) · código privado
 
 **FechaFolha**<br>
 Fechamento de salários e comissões para redes de lojas, com relatórios em Excel para celular e computador.<br>
@@ -54,13 +53,14 @@ Meu site pessoal, com projetos, conhecimentos e currículo. Responsivo, com nave
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
 </p>
 
-Testes com Vitest, Testing Library e PHPUnit.
+Testes com Vitest, Testing Library e PHPUnit.<br>
+Integração com a API da OpenAI, com saída estruturada e function calling.
 
 <details>
 <summary><strong>English</strong></summary>
 <br>
 
-I'm an Information Systems student and an IT support intern at Grupo Rio Mais, in Brazil. At the company, I also build the internal contract management system, from front end to back end, with React, TypeScript, Laravel and PostgreSQL.
+I'm an Information Systems student and an IT support intern at Grupo Rio Mais, in Brazil. At the company, I also build Mais Contratos, the internal contract management system, from front end to back end, with React, TypeScript, Laravel, PostgreSQL and the OpenAI API.
 
 My [portfolio](https://joao-furtado-portfolio-v1.vercel.app/) is in Portuguese, but feel free to reach out in English on [LinkedIn](https://www.linkedin.com/in/joao-guilherme-pereira-furtado) or by [email](mailto:joaogpfurtado@gmail.com).
 
